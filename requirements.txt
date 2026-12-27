@@ -1,0 +1,13 @@
+# Core LLM & Agent Framework
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+google-genai
+langchain-community
+
+# Search Tool (for TAVILY_API_KEY)
+langchain-tavily
+
+# Environment & Data Validation
+python-dotenv
