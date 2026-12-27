@@ -69,13 +69,18 @@ Enter a question in the chat box, such as “What is the weather in Pune?” or 
 
 ## Screenshots
 
-Add screenshots of the app to a `screenshots/` folder in this repository, then embed them here. For example:
+Add screenshots of the app :
+<img width="1920" height="1080" alt="Screenshot (1549)" src="https://github.com/user-attachments/assets/b535bdf0-1502-4ccc-ae63-438d3c866497" />
+<img width="1920" height="1080" alt="Screenshot (1548)" src="https://github.com/user-attachments/assets/675516ae-9401-425a-8503-2fa8f4c85788" />
+<img width="1920" height="1080" alt="Screenshot (1550)" src="https://github.com/user-attachments/assets/ecaab555-eafd-4741-ad25-4f93bb13f02b" />
+<img width="1920" height="1080" alt="Screenshot (1552)" src="https://github.com/user-attachments/assets/d38bba51-c7c9-4a58-a93f-27a738cfa090" />
+<img width="1920" height="1080" alt="Screenshot (1553)" src="https://github.com/user-attachments/assets/cb957a71-a756-4ff0-9cd8-796fda331024" />
+<img width="1920" height="1080" alt="Screenshot (1554)" src="https://github.com/user-attachments/assets/6ef7bd09-12fe-48b2-b73a-99225ac1a597" />
 
-```markdown
-![City Assistant chat](screenshots/city-assistant-chat.png)
-```
 
-<!-- Add screenshot links above when images are available. -->
+
+
+
 
 ## Project files
 
