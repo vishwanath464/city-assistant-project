@@ -6,8 +6,13 @@ langgraph
 google-genai
 langchain-community
 
+# Streamlit UI and HTTP requests
+streamlit
+requests
+
 # Search Tool (for TAVILY_API_KEY)
 langchain-tavily
+tavily-python
 
 # Environment & Data Validation
 python-dotenv
